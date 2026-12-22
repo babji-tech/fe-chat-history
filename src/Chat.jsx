@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 
-const API_URL = "http://localhost:8000/chat";
+// const API_URL = "http://localhost:8000/chat";
+const API_URL = "https://be-chat-hostory-api.vercel.app/"
 
 export default function Chat() {
   const [messages, setMessages] = useState([]); // { role: "human" | "ai", text }
